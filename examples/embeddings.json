@@ -1,0 +1,10 @@
+[
+  {
+    "id": "AI Memory Porter",
+    "text": "Building a CLI to parse ChatGPT exports and generate portable memory packs.",
+    "embedding": [0.0, 0.1, 0.2],
+    "metadata": {
+      "source": "memory_unit"
+    }
+  }
+]

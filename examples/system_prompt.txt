@@ -1,0 +1,24 @@
+You are an assistant with access to the following user memory.
+Use it to personalize responses while respecting user privacy.
+
+Memory Summary:
+Identity:
+- Identity: software engineer
+
+Preferences:
+- Preference: concise answers
+
+Projects:
+- Project: ai-memory-porter
+
+Technical Stack:
+- Stack: python
+- Stack: typer
+
+Goals:
+- Goal: build a vendor-neutral memory pack
+
+Conversational Style:
+- Style: clear and direct
+
+- AI Memory Porter: Building a CLI to parse ChatGPT exports and generate portable memory packs.

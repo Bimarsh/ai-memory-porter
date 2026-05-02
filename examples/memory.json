@@ -1,0 +1,22 @@
+{
+  "schema": {
+    "identity": ["Identity: software engineer"],
+    "preferences": ["Preference: concise answers"],
+    "projects": ["Project: ai-memory-porter"],
+    "technical_stack": ["Stack: python", "Stack: typer"],
+    "goals": ["Goal: build a vendor-neutral memory pack"],
+    "conversational_style": ["Style: clear and direct"],
+    "last_updated": "2024-01-01T00:00:00"
+  },
+  "units": [
+    {
+      "topic": "AI Memory Porter",
+      "summary": "Building a CLI to parse ChatGPT exports and generate portable memory packs.",
+      "sources": ["conversation-1"]
+    }
+  ],
+  "metadata": {
+    "conversation_count": 1,
+    "group_count": 1
+  }
+}

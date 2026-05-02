@@ -1,0 +1,54 @@
+[
+  {
+    "id": "conversation-1",
+    "title": "Build a CLI tool",
+    "create_time": 1704067200,
+    "update_time": 1704153600,
+    "mapping": {
+      "1": {
+        "message": {
+          "id": "msg-1",
+          "author": {"role": "user"},
+          "create_time": 1704067200,
+          "content": {"parts": ["I am a software engineer working on ai-memory-porter."]}
+        }
+      },
+      "2": {
+        "message": {
+          "id": "msg-2",
+          "author": {"role": "assistant"},
+          "create_time": 1704067260,
+          "content": {"parts": ["Great, let's outline a plan and keep responses concise."]}
+        }
+      },
+      "3": {
+        "message": {
+          "id": "msg-3",
+          "author": {"role": "user"},
+          "create_time": 1704067320,
+          "content": {"parts": ["My goal is to create a vendor-neutral memory pack."]}
+        }
+      }
+    }
+  },
+  {
+    "id": "conversation-2",
+    "title": "Preferred stack",
+    "create_time": 1704240000,
+    "update_time": 1704326400,
+    "messages": [
+      {
+        "id": "msg-4",
+        "role": "user",
+        "create_time": 1704240000,
+        "content": "I prefer Python and Typer for CLIs."
+      },
+      {
+        "id": "msg-5",
+        "role": "assistant",
+        "create_time": 1704240060,
+        "content": "Noted. We'll keep it clean and direct."
+      }
+    ]
+  }
+]

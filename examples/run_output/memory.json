@@ -1,0 +1,43 @@
+{
+  "schema": {
+    "identity": [
+      "Identity: a software engineer working on ai-memory-porter"
+    ],
+    "preferences": [
+      "Preference: Python and Typer for CLIs"
+    ],
+    "projects": [
+      "Project: ai-memory-porter"
+    ],
+    "technical_stack": [
+      "Stack: python"
+    ],
+    "goals": [
+      "Goal: to create a vendor-neutral memory pack"
+    ],
+    "conversational_style": [
+      "Style: clean and direct"
+    ],
+    "last_updated": "2024-01-02T18:01:00"
+  },
+  "units": [
+    {
+      "topic": "Build a CLI tool",
+      "summary": "Build a CLI tool I am a software engineer working on ai-memory-porter. My goal is to create a vendor-neutral memory pack. Great, let's outline a plan and keep responses concise.",
+      "sources": [
+        "conversation-1"
+      ]
+    },
+    {
+      "topic": "Preferred stack",
+      "summary": "We'll keep it clean and direct. Preferred stack I prefer Python and Typer for CLIs. Noted.",
+      "sources": [
+        "conversation-2"
+      ]
+    }
+  ],
+  "metadata": {
+    "conversation_count": 2,
+    "group_count": 2
+  }
+}
